@@ -1,0 +1,91 @@
+body {
+    background-color: black;
+    color: var(--text);
+}
+img{
+    width : 60px;
+    height: auto;
+}
+
+.white-icon {
+    width: 40px;
+    height: auto;
+
+    filter:
+        brightness(0)
+        saturate(100%)
+        invert(47%)
+        sepia(98%)
+        saturate(1862%)
+        hue-rotate(203deg)
+        brightness(98%)
+        contrast(95%);
+}
+
+.head {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 20px;
+	text-align: center;
+}
+
+.text {
+    margin-left: 90px;
+	text-align: center;
+	font-size: 3rem;
+	font-weight: 700;
+	color: var(--text);
+	margin-bottom: 2rem;
+}
+.gift{
+    position: absolute;
+	width: 120px;
+
+	top: 390px;
+	left: 300px;
+	transform: rotate(35deg);
+}
+.strawberry {
+	position: absolute;
+	width: 80px;
+
+	top: 300px;
+	left: 320px;
+	transform: rotate(20deg);
+}
+
+.waffle {
+	position: absolute;
+	width: 90px;
+
+	bottom: 80px;
+	right: 60px;
+	transform: rotate(50deg);
+}
+
+.foot{
+    position: absolute;
+	width: 200px;
+	color: red;
+	top: 550px;
+	left: 120px;
+}
+
+.foot-blue{
+    color : var(--secondary);
+    position: absolute;
+	width: 200px;
+	top: 600px;
+	left: 120px;
+}
+
+:root {
+	--bg: #0f172a;
+	--surface: #1e293b;
+	--primary: #3b82f6;
+	--secondary: #60a5fa;
+	--text: #e0f2fe;
+}
